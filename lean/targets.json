@@ -24,6 +24,30 @@
           "value": "这一非零性将确定，在两个对角端点处，亚纯延拓的每个负偶整数候选极点都确为单极点。"
         }
       },
+      "review": {
+        "boundary_cases": "The index starts at one. The polynomial sum includes the zero index, and a Bell profile of weight zero contributes only at degree zero. The largest admitted sum index uses a single profile position.",
+        "correspondence": {
+          "conclusion": "The Bell polynomial of degree index two plus twice the input index has nonzero value at its specified negative even argument.",
+          "correspondence": "The rational finite sums implement the source arithmetic. The coordinate bound in each finite profile follows from the unweighted count constraint, and one-based positions encode the weighted count and sequence lookups.",
+          "definitions": "Theorem One dot Five gives the Bernoulli sequence. Definition One dot One and Equations One dot Twenty and One dot Twenty-One give the polynomial and the two constraints on ordinary Bell profiles.",
+          "hypotheses": "The input index is any positive natural number. The sequence is fixed and the argument is minus twice the input index.",
+          "reviewer": "site-review-3NZ2YMQFNuW4YSPWhC5NqzALuGXsQAbG_3lBUtcOli4",
+          "scope": "The frozen proposition covers Open Problem One dot Six, item one. The endpoint residue relation explains its analytic consequence. Remark Two dot Seven gives the corresponding even-index form.",
+          "source_statement": "The first item of Open Problem One dot Six on page four of the first arXiv version asks for nonvanishing of the endpoint Bell value for every positive natural index."
+        },
+        "dependencies": "The target uses Mathlib Bernoulli numbers together with finite sums, products, factorials and rational arithmetic. The analytic endpoint formula gives the interpretation of the result.",
+        "domains": "Natural numbers index degrees, profile counts and exponents. The sequence, the evaluation argument and the value are rational. Embedding the rationals in the analytic scalar field preserves nonvanishing.",
+        "evidence": {
+          "audit_sha256": "f369b18feeed90493b499b8f34ea5c36d84cad1233ea7588275e06849617461e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d76d576c669e11c062e4a24f51bf4afd6be28f6be5af355089896acb32520c0c"
+        },
+        "nonvacuity": "The least admissible index is one. Every admissible index determines a rational evaluation and the polynomial range includes all indices through its degree.",
+        "preparer": "site-publication-d9c6ac3e0f0a2910ee9b7cec1a810e6e49ea9c15",
+        "reviewer": "site-review-3NZ2YMQFNuW4YSPWhC5NqzALuGXsQAbG_3lBUtcOli4",
+        "source_sha256": "660adc249a671f6c766980cbfbd8332e9fcf5c79bbe48f73d2a91ea9b89dae86",
+        "target_digest": "0033ba955bf8c3f63025362f8d5f1a5b33d05c2d5f46fabf4235a5a1beb3d337"
+      },
       "source": {
         "authors": [
           "Bart Rosenzweig",
@@ -35,7 +59,7 @@
         "revision": "d9c6ac3e0f0a2910ee9b7cec1a810e6e49ea9c15",
         "sha256": "660adc249a671f6c766980cbfbd8332e9fcf5c79bbe48f73d2a91ea9b89dae86"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0033ba955bf8c3f63025362f8d5f1a5b33d05c2d5f46fabf4235a5a1beb3d337"
     }
   }
