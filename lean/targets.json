@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-180237-A10A-RosenzweigStanfillEndpointBellNonvanishing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $B_k$ be the Bernoulli numbers with $B_1=-\\tfrac12$, and set $S_2=(s_k^{(2)})_{k\\ge 1}$ with $s_k^{(2)}=-B_k/k$.\n\nFor a sequence $S=(s_i)_{i\\ge 1}$ and a nonnegative integer $n$, define\n$$\np_{n,S}(t)=\\sum_{k=0}^{n}\\frac{(-1)^k}{k!}\\,\\widehat B_{n,k}(s_1,\\ldots,s_{n-k+1})\\,t^k.\n$$\n\nThe partial ordinary Bell polynomial is\n$$\n\\widehat B_{n,k}(z_1,\\ldots,z_{n-k+1})\n=\\sum_{\\substack{\\sum_{i=1}^{n-k+1}r_i=k\\\\\n                 \\sum_{i=1}^{n-k+1}i\\,r_i=n}}\n  \\frac{k!}{\\prod_{i=1}^{n-k+1}r_i!}\\prod_{i=1}^{n-k+1}z_i^{r_i}.\n$$\nThe sum runs over tuples of nonnegative integers $(r_1,\\ldots,r_{n-k+1})$ satisfying both displayed constraints.\n\nShow that $p_{2+2m,S_2}(-2m)\\ne 0$ for every positive integer $m$.\n\nAt each diagonal endpoint $x=y\\in\\{-1,1\\}$, Theorem One dot Five gives the residue of $K_2(t,x,y)$ at the possible simple pole $t=-2m$ as $e^{2m\\gamma_E}p_{2+2m,S_2}(-2m)$, where $\\gamma_E$ is the Euler–Mascheroni constant.",
+          "title": "Bell polynomial nonvanishing for endpoint residues",
+          "value": "The nonvanishing would show that every candidate at a negative even integer is a genuine simple pole of the meromorphic continuation at each of the two diagonal endpoints."
+        },
+        "zh": {
+          "statement": "设 $B_k$ 为伯努利数，采用 $B_1=-\\tfrac12$ 的约定。令 $S_2=(s_k^{(2)})_{k\\ge 1}$，其中 $s_k^{(2)}=-B_k/k$。\n\n对数列 $S=(s_i)_{i\\ge 1}$ 和非负整数 $n$，定义\n$$\np_{n,S}(t)=\\sum_{k=0}^{n}\\frac{(-1)^k}{k!}\\,\\widehat B_{n,k}(s_1,\\ldots,s_{n-k+1})\\,t^k.\n$$\n\n其中普通偏贝尔多项式为\n$$\n\\widehat B_{n,k}(z_1,\\ldots,z_{n-k+1})\n=\\sum_{\\substack{\\sum_{i=1}^{n-k+1}r_i=k\\\\\n                 \\sum_{i=1}^{n-k+1}i\\,r_i=n}}\n  \\frac{k!}{\\prod_{i=1}^{n-k+1}r_i!}\\prod_{i=1}^{n-k+1}z_i^{r_i}.\n$$\n求和遍历满足所列两个条件的所有非负整数组 $(r_1,\\ldots,r_{n-k+1})$。\n\n证明对每个正整数 $m$ 都有 $p_{2+2m,S_2}(-2m)\\ne 0$。\n\n在两个对角端点 $x=y\\in\\{-1,1\\}$ 处，定理一·五给出 $K_2(t,x,y)$ 在候选单极点 $t=-2m$ 的留数 $e^{2m\\gamma_E}p_{2+2m,S_2}(-2m)$，其中 $\\gamma_E$ 为欧拉–马歇罗尼常数。",
+          "title": "端点留数的贝尔多项式非零性",
+          "value": "这一非零性将确定，在两个对角端点处，亚纯延拓的每个负偶整数候选极点都确为单极点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Bart Rosenzweig",
+          "Jonathan Stanfill"
+        ],
+        "locator": "Open Problem One dot Six, item one, on page four. Theorem One dot Five defines the Bernoulli sequence. Definition One dot One and Equations One dot Twenty and One dot Twenty-One define the polynomial.",
+        "path": "README.md",
+        "prior_credit": "Bart Rosenzweig and Jonathan Stanfill posed the nonvanishing conjecture in their paper and derived the endpoint residue formula.",
+        "revision": "d9c6ac3e0f0a2910ee9b7cec1a810e6e49ea9c15",
+        "sha256": "660adc249a671f6c766980cbfbd8332e9fcf5c79bbe48f73d2a91ea9b89dae86"
+      },
+      "state": "preparing",
+      "target_digest": "0033ba955bf8c3f63025362f8d5f1a5b33d05c2d5f46fabf4235a5a1beb3d337"
+    }
+  }
 }
