@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the first index the sequence value is one half. The value at index zero is never read by a Bell profile.",
+      "clause": "bernoulli-sequence",
+      "conclusion": "The Lean sequence assigns the source coefficient at every index used in the Bell polynomial products.",
+      "definitions": "The source uses minus the Bernoulli number divided by its index. Lean uses the rational Bernoulli numbers with first Bernoulli number negative one half.",
+      "dependencies": "The coefficient uses the Bernoulli number supplied by Mathlib, rational negation and division, and coercion from natural numbers.",
+      "hypotheses": "A lookup index is positive, so its coercion to a rational gives a nonzero denominator.",
+      "nonvacuity": "The sequence is defined at every positive natural index. In particular the first position is available for each summand in the target.",
+      "quantifiers": "The source defines the sequence at each positive index. Each sequence lookup in Lean has index equal to a finite position value plus one.",
+      "scope_and_credit": "Theorem One dot Five and the notation in Section One dot Two of the first version are due to Bart Rosenzweig and Jonathan Stanfill.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At sum index zero and positive degree the filtered set is empty. At both indices zero the all-zero profile contributes one.",
+      "clause": "ordinary-bell-polynomial",
+      "conclusion": "The filtered sums impose both the ordinary and weighted counts. Every profile contributes the factorial quotient times the prescribed product of powers.",
+      "definitions": "The position value plus one gives the original one-based index. Finite profile entries enumerate the nonnegative counts through the sum index inclusive.",
+      "dependencies": "The expression uses finite sums and products, natural factorials and rational power and division. Every factorial in a denominator is positive.",
+      "hypotheses": "The outer polynomial uses sum indices from zero through the degree index, so natural subtraction in the profile length agrees with the original subtraction.",
+      "nonvacuity": "At sum index equal to a positive degree the profile with its only coordinate equal to that degree passes both constraints.",
+      "quantifiers": "The summation is over every nonnegative tuple of the prescribed length satisfying both constraints. The ordinary sum constraint bounds every entry by the sum index.",
+      "scope_and_credit": "Equations One dot Twenty and One dot Twenty-One specify the ordinary Bell polynomial and both profile constraints used in the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero index term uses zero factorial and the zeroth power. At zero degree the constant polynomial has value one.",
+      "clause": "residue-polynomial",
+      "conclusion": "The finite range ends just after the degree. The sign, factorial denominator, Bell factor and argument exponent reproduce the displayed sum.",
+      "definitions": "The polynomial value is the sum of the ordinary Bell values multiplied by the signed reciprocal factorial and the corresponding power of the argument.",
+      "dependencies": "This expression uses the ordinary Bell definition and natural factorials. The determinant expression in the paper is another expression for this same polynomial.",
+      "hypotheses": "The sequence in the expression supplies every positive index used by a profile. A rational sequence and argument suffice for this problem.",
+      "nonvacuity": "The summation range contains zero for every natural degree. For the stated target the degree is at least four.",
+      "quantifiers": "Definition One dot One applies to a nonnegative degree index and sums over every index from zero to that degree inclusive.",
+      "scope_and_credit": "This is the sum definition in Definition One dot One and Equation One dot Five, used by the authors to state the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first included index is one, giving degree four and argument minus two. The index zero is outside the authors’ natural number range for this item.",
+      "clause": "positive-index-nonvanishing",
+      "conclusion": "The target asks for a nonzero value at that degree and argument for every admitted index, matching the affirmative assertion posed in the first item.",
+      "definitions": "The argument is minus twice the index in the rationals. The degree is two plus twice the index and the sequence is the Bernoulli sequence from Theorem One dot Five.",
+      "dependencies": "The claim uses the Bernoulli sequence and the ordinary Bell sum. The analytic residue formula explains the question and supplies no premise to its Lean statement.",
+      "hypotheses": "The index lower bound excludes zero as in the original question. The rational value needs no spatial parameter or assumption about an endpoint.",
+      "nonvacuity": "The natural number one satisfies the hypothesis, and the condition also holds for every larger natural number.",
+      "quantifiers": "The final universal quantifier is over natural number indices with a lower bound of one. It covers every positive integer from the original question.",
+      "scope_and_credit": "Bart Rosenzweig and Jonathan Stanfill posed this as the first item of Open Problem One dot Six. Their Remark Two dot Seven identifies it with the even indices of the combined conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Rational division at actual sequence indices and all factorial divisions have nonzero denominators, including the zero factorial case.",
+      "clause": "rational-domain",
+      "conclusion": "The rational value maps to the value in the analytic setting, and the injective embedding preserves and reflects nonvanishing.",
+      "definitions": "Bernoulli numbers are rational, the index is converted to a rational before division, and the special evaluation point is a negative integer embedded in the rationals.",
+      "dependencies": "The ordinary Bell formula and the polynomial sum use only rational field operations and natural exponents, which commute with the rational embedding.",
+      "hypotheses": "All arithmetic in the Bell formulas can be performed over the rationals. The natural counts are exponent and summation indices.",
+      "nonvacuity": "The sequence, coefficients and negative even evaluation points exist in the rationals for each admissible natural index.",
+      "quantifiers": "The rational model is used uniformly for every sequence value, polynomial argument and polynomial evaluation in the target.",
+      "scope_and_credit": "The rational domain records the arithmetic content of the authors’ conjecture. The exponential factor in their endpoint residue formula belongs to the analytic application.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d76d576c669e11c062e4a24f51bf4afd6be28f6be5af355089896acb32520c0c",
+  "repository": "lean4human/L4H-20261211-180237-A10A-RosenzweigStanfillEndpointBellNonvanishing",
+  "reviewer_operation": "site-review-3NZ2YMQFNuW4YSPWhC5NqzALuGXsQAbG_3lBUtcOli4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first item of Open Problem One dot Six, its positive index range, the Bernoulli sequence of Theorem One dot Five, the polynomial sum of Definition One dot One and both ordinary Bell profile constraints are accounted for. The value is rational and the rational embedding preserves the requested nonvanishing. The other items concern interior residues, and the analytic endpoint residue relation supplies the motivation.",
+  "source_digest": "660adc249a671f6c766980cbfbd8332e9fcf5c79bbe48f73d2a91ea9b89dae86",
+  "target_id": "proposition"
+}
